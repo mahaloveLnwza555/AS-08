@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกี่ยวกับเรา</title>
+    <style>
+  .gallery img {
+    transition: 0.3s;
+  }
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+</style>
+</head>
+<body>
+    {% extends "base.html" %}
+    {% block title %}
+    <title>เกี่ยวกับเรา</title>
+    {% endblock %}
+    {% block content %}
+    
+    <div class="container my-5">
+
+  <!-- หัวข้อ -->
+  <h1 class="text-center mb-4" style=" color: grey;">ภาพกิจกรรม</h1>
+
+  <!-- รูปภาพ -->
+  <div class="row g-3 gallery">
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="img-fluid rounded" style="height:200px; object-fit:cover;">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c" class="img-fluid rounded" style="height:200px; object-fit:cover;">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="img-fluid rounded" style="height:200px; object-fit:cover;">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://cdn.pixabay.com/photo/2020/11/19/19/14/circuit-board-5759541_1280.jpg" class="img-fluid rounded" style="height:200px; object-fit:cover;">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="img-fluid rounded" style="height:200px; object-fit:cover;">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://cdn.pixabay.com/photo/2019/08/08/16/54/cpu-4393376_960_720.jpg" class="img-fluid rounded" style="height:200px; object-fit:cover;">
+    </div>
+
+  </div>
+
+</div>
+    
+
+    {% endblock %}
+    
+</body>
+</html>

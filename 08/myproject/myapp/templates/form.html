@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรกของเว็บไซต์</title>
+  
+    
+</head>
+<body>
+    {% extends "base.html" %}
+    {% block title %}
+    <title>แบบบันทึกข้อมูลประชากร</title>
+    {% endblock %}
+    {% block content %}
+    
+    <div class="container my-5">
+  <div class="p-4 border rounded shadow-sm" style="max-width:500px; margin:auto;">
+
+    <h3 class="text-center mb-3">สมัครรับข่าวสาร</h3>
+
+    <form>
+      <!-- ชื่อ -->
+      <div class="mb-3">
+        <label class="form-label">ชื่อ</label>
+        <input type="text" class="form-control" placeholder="กรอกชื่อของคุณ">
+      </div>
+
+      <!-- อีเมล -->
+      <div class="mb-3">
+        <label class="form-label">อีเมล</label>
+        <input type="email" class="form-control" placeholder="example@email.com">
+      </div>
+
+      <!-- ปุ่ม -->
+      <div class="d-grid">
+        <button type="submit" class="btn btn-dark">สมัครสมาชิก</button>
+      </div>
+    </form>
+
+  </div>
+</div>
+
+    {% endblock %}
+</body>
+</html>
